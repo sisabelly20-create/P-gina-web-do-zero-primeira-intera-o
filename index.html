@@ -1,93 +1,70 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Blog</title>
-        <link rel="stylesheet" href="style.css">
-        </head>
-        <header>
-    <body>
-<header>
-    <h1>Meu blog tech</h1>
-    <p>Vou compartinhar conhecimento sobre a
-        vida animal no Brasil</p>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Meu blog tech</h1>
+        <p>Vou compartilhar conhecimento sobre a vida animal no Brasil</p>
+        <button id="btn-tema">🌙 Modo Escuro</button>
     </header>
+
     <main>
         <article>
-           <div>
-               <h2> Conhecimento da vida selvagem do Brasil</h2>
-               <p class="artigo-autor">Por: Isabelly Vitória</p>
-               <p>Bem-vindo! Este espaço foi criado para compartilhar
-                   a riqueza e os mistérios do reino animal do nosso país.
-                 Prepare-se para descobrir curiosidades fascinantes.</p>
-                 
+            <div class="conteudo-texto">
+                <h2>Conhecimento da vida selvagem do Brasil</h2>
+                <p class="artigo-autor">Por: Isabelly Vitória</p>
+                <p>Bem-vindo! Este espaço foi criado para compartilhar a riqueza e os mistérios do reino animal do nosso país. Prepare-se para descobrir curiosidades fascinantes.</p>
+            </div>
+            <img src="vidaanimal.jpeg" alt="Fotografia em plano aberto da fauna brasileira, mostrando animais nativos como uma onça-pintada e araras coloridas em meio à vegetação verde exuberante de uma floresta tropical">
+        </article>
+
+        <article>
+            <div class="conteudo-texto">
+                <h2>Animais da Amazônia</h2>
+                <p class="artigo-autor">Por: Isabelly Vitória</p>
+                <p>A vida selvagem no Brasil é uma das mais ricas do planeta, abrigando animais únicos como a onça-pintada, a arara e o tucano em biomas como a Amazônia e o Pantanal. Preservar essa fauna é essencial para o equilíbrio da natureza.</p>
+                <div class="area-botoes">
+                    <button class="btn-curtir">🌱 <span>0</span></button>
+                    <button class="btn-curtir">🇧🇷 <span>0</span></button>
                 </div>
-                <img src="vidaanimal.jpeg" alt="Fotografia em plano aberto da fauna brasileira, 
-                mostrando animais nativos como uma
-                onça-pintada e araras coloridas em meio à vegetação verde exuberante de uma floresta tropical">
-               <div>
+            </div>
+            <img src="animais.png" alt="A ilustração apresenta uma imagem dividida ao meio: de um lado, uma onça-pintada na floresta tropical verdejante; do outro, uma girafa na savana ensolarada">
         </article>
-        <article>
-            <h2>Animais da Amazonas</h2>
-            <p class="artigo-autor"></p>
-            <p>A vida selvagem no Brasil é uma das mais ricas do planeta, 
-                abrigando animais únicos como a onça-pintada, a arara e o tucano em biomas como a Amazônia e o Pantanal.
-                 Preservar essa fauna é essencial para o equilíbrio da natureza.</p>
-              <button>🐆 <span>0</span>​</button>
-              <button>🇧🇷​​<span>0</span>​</button>
-             </div>
-             <img src="animais.png" alt="A ilustração apresenta uma imagem dividida ao meio: de um lado, uma onça-pintada na floresta tropical verdejante; 
-             do outro, uma girafa na savana ensolarada">
-        </article>
-        <article>
-            <h2>Onça-Pintada: O Tesouro do Brasil</h2>
-            <p class="artigo-autor"></p>
-            <p>A onça-pintada é o maior felino das Américas e um predador essencial para o equilíbrio da natureza,
-                 destacando-se pela força e pela pelagem amarelada com manchas pretas em forma de rosetas.</p>
-              <button>🐆 <span>0</span>​</button>
-              <button>🇧🇷​​<span>0</span>​</button>
-             </div>
-             <img src="onça.jpeg" alt="Uma onça-pintada majestosa está em pé sobre um tronco caído e coberto de musgo, no coração de uma floresta tropical exuberante.
-              Com a sua pelagem dourada marcada por rosetas pretas, ela destaca-se em meio à vegetação">
-        </article>
-        <article>
-            <h2> Arara-Vermelha: A Joia dos Céus do Brasil</h2>
-            <p class="artigo-autor"></p>
-            <p>A arara é uma das aves mais conhecidas do Brasil, famosa pela sua plumagem vibrante em tons de azul, 
-                vermelho e amarelo. Habitante de florestas como a Amazônia e o Pantanal,</p>
-              <button>🐆 <span>0</span>​</button>
-              <button>🇧🇷​​<span>0</span>​</button>
-             </div>
-             <img src="vermelha.jpeg" alt="Uma arara-vermelha vibrante está empoleirada num tronco de árvore coberto de musgo na densa floresta tropical brasileira.
-              As suas penas vermelhas, amarelas e azuis destacam-se contra o fundo de palmeiras">
-        </article>
-        
-           </main> 
-       </body>
-       <script>
-        const botoes = document.querySelectorAll("button"); 
 
-        botoes. forEach(function(botao) { 
+        <article>
+            <div class="conteudo-texto">
+                <h2>Onça-Pintada: O Tesouro do Brasil</h2>
+                <p class="artigo-autor">Por: Isabelly Vitória</p>
+                <p>A onça-pintada é o maior felino das Américas e um predador essencial para o equilíbrio da natureza, destacando-se pela força e pela pelagem amarelada com manchas pretas em forma de rosetas.</p>
+                <div class="area-botoes">
+                    <button class="btn-curtir">🐆 <span>0</span></button>
+                    <button class="btn-curtir">🇧🇷 <span>0</span></button>
+                </div>
+            </div>
+            <img src="onça.jpeg" alt="Uma onça-pintada majestosa está em pé sobre um tronco caído e coberto de musgo, no coração de uma floresta tropical exuberante. Com a sua pelagem dourada marcada por rosetas pretas, ela destaca-se em meio à vegetação">
+        </article>
 
-            let curtiu = false;
-            
-            botao.addEventListener('click', botaoClicado);
-            function botaoClicado(){
-                console.log("fui clicado");
-                let texto = botao.querySelector("span");
-                if (curtiu === false){
-                    texto.textContent++;
-                    curtiu = true;
-                } else{
-                    texto.textContent--;
-                    curtiu = false ;
-                }
-                     }
-            })
-    
-        
-       </script>
+        <article>
+            <div class="conteudo-texto">
+                <h2>Arara-Vermelha: A Joia dos Céus do Brasil</h2>
+                <p class="artigo-autor">Por: Isabelly Vitória</p>
+                <p>A arara é uma das aves mais conhecidas do Brasil, famosa pela sua plumagem vibrante em tons de azul, vermelho e amarelo. Habitante de florestas como a Amazônia e o Pantanal.</p>
+                <div class="area-botoes">
+                    <button class="btn-curtir">🦜 <span>0</span></button>
+                    <button class="btn-curtir">🇧🇷 <span>0</span></button>
+                </div>
+            </div>
+            <img src="vermelha.jpeg" alt="Uma arara-vermelha vibrante está empoleirada num tronco de árvore coberto de musgo na densa floresta tropical brasileira. As suas penas vermelhas, amarelas e azuis destacam-se contra o fundo de palmeiras">
+        </article>
+    </main>
 
+    <script src="script.js"></script>
+</body>
 </html>

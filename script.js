@@ -1,18 +1,30 @@
-const botoes = document.querySelectorAll("button");
+const botoesCurtir = document.querySelectorAll(".btn-curtir");
 
-        botoes.forEach(function(botao){
-            let curtiu = false;
-            botao.addEventListener("click", botaoClicado);
-            function botaoClicado(){
-                console.log("fui clicado");
-                let texto = botao.querySelectorAll("span");
-                if(curtiu === false){
-                    texto.textContent++;
-                    curtiu = true;
-                } else{
-                    textContent--;
-                    curtiu = false;
-                }
-            }
+botoesCurtir.forEach(function(botao) {
+    let curtiu = false;
 
-        })
+    botao.addEventListener("click", function() {
+        let texto = botao.querySelector("span");
+        
+        if (curtiu === false) {
+            texto.textContent++;
+            curtiu = true;
+        } else {
+            texto.textContent--;
+            curtiu = false;
+        }
+    });
+});
+
+const botaoTema = document.getElementById("btn-tema");
+const corpoPagina = document.body;
+
+botaoTema.addEventListener("click", function() {
+    corpoPagina.classList.toggle("modo-escuro");
+
+    if (corpoPagina.classList.contains("modo-escuro")) {
+        botaoTema.textContent = "☀️ Modo Claro";
+    } else {
+        botaoTema.textContent = "🌙 Modo Escuro";
+    }
+});
